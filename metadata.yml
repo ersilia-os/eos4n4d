@@ -40,7 +40,7 @@ Source Code: https://github.com/sieber-lab/AIbiotics
 License: MIT
 Contributor: arnaucoma24
 Incorporation Date: '2026-03-24'
-Last Packaging Date: '2026-10-30'
+Last Packaging Date: '2026-12-09'
 Release: v1.1.0
 S3: https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos4n4d.zip
 DockerHub: https://hub.docker.com/r/ersiliaos/eos4n4d
@@ -48,9 +48,9 @@ Docker Architecture: AMD64
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos4n4d_v1.sif
 Model Size: 1259.0
 Environment Size: 1994.0
-Image Size: 3207.34
-Computational Performance 1: 28.62
-Computational Performance 2: 17.85
-Computational Performance 3: 18.3
-Computational Performance 4: 69.9
-Computational Performance 5: 301.92
+Image Size: 1743.46
+Computational Performance 1: 30.79
+Computational Performance 2: 20.77
+Computational Performance 3: 22.28
+Computational Performance 4: 101.41
+Computational Performance 5: 467.8
