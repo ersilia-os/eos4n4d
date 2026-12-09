@@ -3,7 +3,7 @@
 Reports a weighted accumulation score capturing how much compound builds up inside Gram-negative bacteria, the bottleneck that stops most antibacterial chemistry from working. Köllen and colleagues blend an AutoML model fitted on the Richter Escherichia coli accumulation data with TwinBooster, a zero-shot predictor for distant chemistry, weighting the two by a molecules mean Tanimoto similarity to its five nearest training compounds. They used the score to triage generated structures before synthesis, and what they made was active against E. coli and Staphylococcus aureus.
 
 This model was incorporated on 2026-03-24.
-Last packaged on 2026-10-30.
+Last packaged on 2026-12-09.
 
 ## Information
 ### Identifiers
@@ -43,12 +43,12 @@ Below are the **Output Columns** of the model:
 ### Resource Consumption
 - **Model Size (Mb):** `1259`
 - **Environment Size (Mb):** `1994`
-- **Image Size (Mb):** `3207.34`
+- **Image Size (Mb):** `1743.46`
 
 **Computational Performance (seconds):**
-- 10 inputs: `28.62`
-- 100 inputs: `18.3`
-- 10000 inputs: `301.92`
+- 10 inputs: `30.79`
+- 100 inputs: `22.28`
+- 10000 inputs: `467.8`
 
 ### References
 - **Source Code**: [https://github.com/sieber-lab/AIbiotics](https://github.com/sieber-lab/AIbiotics)
